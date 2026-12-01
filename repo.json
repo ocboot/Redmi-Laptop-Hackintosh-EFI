@@ -1,0 +1,56 @@
+{
+  "repo": "Redmi-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "Redmi Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Redmi Laptop (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "redmi"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/Redmi/Redmi G 2021（TIMI A7S）",
+      "slug": "redmi-g-2021-efi",
+      "title_en": "Redmi G 2021",
+      "folder": "Redmi-G-2021",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Redmi/RedmiBook 13 R (TM1953)",
+      "slug": "redmi-redmibook-13-efi",
+      "title_en": "Xiaomi RedmiBook 13",
+      "folder": "Xiaomi-RedmiBook-13",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Redmi/RedmiBook 16 (TM1951)",
+      "slug": "redmi-redmibook-16-efi",
+      "title_en": "Xiaomi RedmiBook 16 Ryzen",
+      "folder": "Xiaomi-RedmiBook-16-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Redmi/RedmiBook Pro 14S (TM2013)",
+      "slug": "redmi-redmibook-pro-14s-tm2013-efi",
+      "title_en": "Xiaomi RedmiBook Pro 14S TM2013 Ryzen",
+      "folder": "Xiaomi-RedmiBook-Pro-14S-TM2013-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Redmi/RedmiBook Pro 15S (TM2017)",
+      "slug": "redmi-redmibook-pro-15s-efi",
+      "title_en": "Xiaomi RedmiBook Pro 15S",
+      "folder": "Xiaomi-RedmiBook-Pro-15S",
+      "version": "1.0.8"
+    }
+  ]
+}
