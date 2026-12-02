@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **Redmi G 2021** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Redmi-G-2021-EFI.7z) · [Details](https://ocboot.com/redmi-g-2021-efi/)
-- **Xiaomi RedmiBook 13** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Xiaomi-RedmiBook-13-EFI.7z) · [Details](https://ocboot.com/redmi-redmibook-13-efi/)
-- **Xiaomi RedmiBook 16 Ryzen** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Xiaomi-RedmiBook-16-Ryzen-EFI.7z) · [Details](https://ocboot.com/redmi-redmibook-16-efi/)
-- **Xiaomi RedmiBook Pro 14S TM2013 Ryzen** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Xiaomi-RedmiBook-Pro-14S-TM2013-Ryzen-EFI.7z) · [Details](https://ocboot.com/redmi-redmibook-pro-14s-tm2013-efi/)
-- **Xiaomi RedmiBook Pro 15S** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Xiaomi-RedmiBook-Pro-15S-EFI.7z) · [Details](https://ocboot.com/redmi-redmibook-pro-15s-efi/)
+- **Redmi G 2021** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Redmi-G-2021-EFI.7z) · [Details](https://ocboot.com/redmi-g-2021-hackintosh-efi/)
+- **Xiaomi RedmiBook 13** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Xiaomi-RedmiBook-13-EFI.7z) · [Details](https://ocboot.com/redmi-redmibook-13-hackintosh-efi/)
+- **Xiaomi RedmiBook 16 Ryzen** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Xiaomi-RedmiBook-16-Ryzen-EFI.7z) · [Details](https://ocboot.com/redmi-redmibook-16-hackintosh-efi/)
+- **Xiaomi RedmiBook Pro 14S TM2013 Ryzen** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Xiaomi-RedmiBook-Pro-14S-TM2013-Ryzen-EFI.7z) · [Details](https://ocboot.com/redmi-redmibook-pro-14s-tm2013-hackintosh-efi/)
+- **Xiaomi RedmiBook Pro 15S** — [EFI Download](https://github.com/ocboot/Redmi-Laptop-Hackintosh-EFI/releases/download/latest/Xiaomi-RedmiBook-Pro-15S-EFI.7z) · [Details](https://ocboot.com/redmi-redmibook-pro-15s-hackintosh-efi/)
 
 ## Installation Guide
 
